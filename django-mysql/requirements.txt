@@ -1,0 +1,15 @@
+# Framework and ORM
+Django==6.1.4
+
+# Configuration
+python-dotenv
+
+# Testing
+pytest
+pytest-django
+
+# Code quality
+ruff
+
+# MySQL
+mysqlclient==2.3.2
