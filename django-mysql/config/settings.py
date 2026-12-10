@@ -21,6 +21,7 @@ INSTALLED_APPS = [
     "people",
     "academics",
     "attendance",
+    "legacy_import",
 ]
 
 AUTH_USER_MODEL = "people.User"
@@ -80,3 +81,11 @@ USE_TZ = True
 
 STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+# Read-only source database for the one-time legacy import.
+DATABASES["legacy"] = {
+    **DATABASES["default"],
+    "NAME": os.environ.get("LEGACY_MYSQL_DATABASE", "legacy"),
+    "TEST": {"MIRROR": "default"},
+}
+DATABASE_ROUTERS = ["config.routers.LegacyRouter"]
