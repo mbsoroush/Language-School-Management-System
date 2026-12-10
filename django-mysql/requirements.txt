@@ -13,3 +13,4 @@ ruff
 
 # MySQL
 mysqlclient==2.3.2
+Faker==40.69.0
