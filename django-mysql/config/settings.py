@@ -22,6 +22,7 @@ INSTALLED_APPS = [
     "academics",
     "attendance",
     "legacy_import",
+    "reports",
 ]
 
 AUTH_USER_MODEL = "people.User"
