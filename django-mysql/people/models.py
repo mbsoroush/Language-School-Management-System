@@ -26,6 +26,7 @@ class Person(models.Model):
     class Meta:
         ordering = ["last_name", "first_name"]
         verbose_name_plural = "people"
+        indexes = [models.Index(fields=["last_name", "first_name"], name="person_name_idx")]
         constraints = [
             models.CheckConstraint(
                 condition=models.Q(national_id__regex=r"^[0-9]{10}$"),

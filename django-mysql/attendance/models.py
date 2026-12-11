@@ -20,6 +20,7 @@ class ClassSession(models.Model):
 
     class Meta:
         ordering = ["-date"]
+        indexes = [models.Index(fields=["date"], name="session_date_idx")]
         constraints = [
             models.UniqueConstraint(fields=["course", "date"], name="unique_course_session_date"),
         ]
