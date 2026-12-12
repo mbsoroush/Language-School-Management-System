@@ -1,3 +1,7 @@
+> **About this folder.** This is my original project for the Database course in my Bachelor's in Computer Engineering: a command-line application over an 11-table MySQL schema. It is kept exactly as I put it on GitHub back then and is not maintained. The rebuild with Django ORM, MySQL 8.4 and Docker is in [`../django-mysql`](../django-mysql). Two things I learned about this version later: its schema has no foreign keys (all relationships were enforced only by the Python code), and `project.sql` does not load as shipped, because one `INSERT` lacks its closing semicolon and two rows share a primary key.
+
+---
+
 # 🎓 Language Class Management
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
