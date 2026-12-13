@@ -210,3 +210,7 @@ The index timings are small at this size; the `EXPLAIN ANALYZE` plans show the r
 The first version was my Database course project: a Python command-line application over an 11-table MySQL schema. It lives in [`original-course-project/`](original-course-project/) exactly as I put it on GitHub back then, and the Git tag `v1-course-project` marks that state of the repository. This rebuild keeps the same domain but replaces the schema, the data access layer and the tooling.
 
 Demo data is generated with Faker and is entirely fictional.
+
+## License
+
+Released under the [MIT License](LICENSE).
