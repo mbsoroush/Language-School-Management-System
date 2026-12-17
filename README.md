@@ -1,4 +1,4 @@
-# Language School Management System
+# 📝 Language School Management System
 
 ![CI](https://github.com/mbsoroush/Language-School-Management-System/actions/workflows/ci.yml/badge.svg)
 
@@ -213,4 +213,4 @@ Demo data is generated with Faker and is entirely fictional.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
